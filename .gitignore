@@ -39,3 +39,5 @@
 
 # debug information files
 *.dwo
+/.vs/KrostganEngine_HierarchicalSystem
+/Krostgan.6c16bad0/x64/Debug
