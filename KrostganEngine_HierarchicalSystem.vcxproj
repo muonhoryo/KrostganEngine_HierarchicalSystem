@@ -102,12 +102,16 @@
     <ClCompile>
       <WarningLevel>Level3</WarningLevel>
       <SDLCheck>true</SDLCheck>
-      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>SFML_STATIC;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\SFML-2.5.1\include;D:\create\c++\KrostganEngine_HierarchicalSystem\KrostganEngine_HierarchicalSystem;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\SFML-2.5.1\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>opengl32.lib;freetype.lib;winmm.lib;gdi32.lib;flac.lib;vorbisenc.lib;vorbisfile.lib;vorbis.lib;ogg.lib;sfml-graphics-s-d.lib;sfml-window-s-d.lib;sfml-system-s-d.lib;sfml-audio-s-d.lib;kernel32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -127,7 +131,33 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="GameObject.cpp" />
+    <ClCompile Include="IHierarchyTrObj.cpp" />
     <ClCompile Include="KrostganEngine_HierarchicalSystem.cpp" />
+    <ClCompile Include="UIElement.cpp" />
+    <ClCompile Include="UIImage.cpp" />
+    <ClCompile Include="UIText.cpp" />
+    <ClCompile Include="UserInterfaceManager.cpp" />
+    <ClCompile Include="WorldTransfObj.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CollectionExts.h" />
+    <ClInclude Include="GameObject.h" />
+    <ClInclude Include="HierarchyTrObj.h" />
+    <ClInclude Include="IDrawable.h" />
+    <ClInclude Include="IHierarchyTrObj.h" />
+    <ClInclude Include="ITransformableObj.h" />
+    <ClInclude Include="TransformableObj.h" />
+    <ClInclude Include="UIElement.h" />
+    <ClInclude Include="UIEmpty.h" />
+    <ClInclude Include="UIImage.h" />
+    <ClInclude Include="UIText.h" />
+    <ClInclude Include="UserInterfaceManager.h" />
+    <ClInclude Include="WorldTransfObj.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Sources\KV_FV_Bruiser.png" />
+    <Image Include="Sources\KV_FV_Guardian_3.png" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
